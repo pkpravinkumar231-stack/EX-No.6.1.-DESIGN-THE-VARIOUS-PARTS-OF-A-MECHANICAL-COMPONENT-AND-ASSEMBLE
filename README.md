@@ -1,68 +1,141 @@
-# EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+# Ex.No.6.1 - DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## AIM: 
-To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
+## AIM
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
+To design the various parts of a mechanical component and assemble it using a bottom-up approach, then convert it into the orthographic view.
+
+## REQUIREMENTS
+
+1. Autodesk Fusion 360
 2. Windows 10
-3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (Integrated graphics recommend 1 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
+## PROCEDURE
 
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
+### A. Base Plate Modelling
 
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
+1. Open Autodesk Fusion 360 and create a new design.
 
-## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+2. Set the document units to Millimeters (mm).
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+3. Select the XY plane and click Create Sketch.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+![image alt]()
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+4. Draw the base plate outer profile using the Line tool.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+5. Apply the overall dimensions of 65.29 mm length and 63.41 mm height using Sketch Dimension (D).
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+6. Draw the required mounting holes using the Circle tool and apply the specified Ø6 mm and Ø4 mm dimensions.
 
-## INPUT: 
+7. Draw the centre slot with a length of 15 mm at the specified position.
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+8. Click Finish Sketch and select the closed profile.
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+9. Choose Create → Extrude and enter 4 mm as the thickness.
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+10. Use Extrude Cut to create the holes and slot if they were not included in the original sketch.
 
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+![image alt]()
 
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+### B. Gear Linkage Modelling
 
-## OUTPUT:
+11. Create a new component named Gear Linkage.
 
-## RESULT:
-Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
+12. Select the XY plane and start a new sketch.
+
+13. Draw the circular gear portion and the extended connecting arm using Circle, Line and Arc tools.
+
+14. Apply the R15 radius to the main circular portion and the specified R3 and R5 radii to the required edges.
+
+![image alt]()
+
+15. Draw the centre hole and lower mounting hole according to the drawing.
+
+16. Create the required gear teeth using the sketch and Pattern tools.
+
+17. Finish Sketch and use Extrude to create a thickness of 4 mm.
+
+![image alt]()
+
+18. Save the completed gear linkage component.
+
+### C. Finger Modelling
+
+19. Create a new component named Finger and select the XY plane.
+
+20. Draw the finger outer profile using Line and Arc tools according to the given drawing.
+
+21. Apply the overall length of 149.84 mm and the required inclined dimensions.
+
+22. Create the rounded portions using the specified R3 and R6 dimensions.
+
+![image alt]()
+
+23. Draw the two mounting holes and maintain the centre distance of 25 mm.
+
+24. Finish Sketch and select Extrude.
+
+25. Enter 10 mm as the extrusion thickness and click OK.
+
+![image alt]()
+
+### D. Link Modelling
+
+26. Create a new component named Link and start a sketch on the XY plane.
+
+27. Draw a straight connecting profile with rounded ends using the Line and Circle tools.
+
+28. Apply the overall length of 55 mm and width of 10 mm.
+
+29. Draw two Ø6 mm holes at the specified positions, maintaining a centre distance of 45 mm.
+
+![image alt]()
+
+30. Finish Sketch and extrude the profile by 4 mm.
+
+![image alt]()
+
+### E. Final Assembly
+
+31. Create a new assembly design and insert the base plate component.
+
+32. Use Ground to fix the base plate in its position.
+
+33. Insert the gear linkage components and position them on the base plate.
+
+34. Use Revolute Joints at the required pivot holes to connect the rotating gear linkages.
+
+35. Insert the connecting links and finger components.
+
+36. Use Revolute Joints to connect the links and fingers according to the assembly drawing.
+
+37. Check the alignment and movement of all components.
+
+38. Save the completed assembly.
+
+![image alt]()
+
+### F. Engineering Drawing
+
+39. Select File → New Drawing → From Design.
+
+![image alt]()
+
+40. Insert the Front View, Top View, Side View and Isometric View.
+
+41. Add the required dimensions and sectional views wherever necessary.
+
+42. Save the completed engineering drawing.
+
+![image alt]()
+
+## OUTPUT
+
+![image alt]()
+
+## RESULT
+
+Thus the given sketch is drawn and drafted using the Fusion 360 tool.
